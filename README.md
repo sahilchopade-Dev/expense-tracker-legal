@@ -1,2 +1,2 @@
 # expense-tracker-legal
-Legal pages for WhatsApp Expense Tracker
+Legal pages for WhatsApp Expense Tracker.
